@@ -40,7 +40,7 @@ middle_character=len(word) // 2
 print(word[middle_character])
 
 # 9. Find the output.
-s = "Kiran Academy"
+s = "Artificial Intelligence"
 print(s[5])
 print(s[-5])
 print(s[0])
